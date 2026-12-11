@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fpdkg-artifact"
+version = "0.2.0"
+description = "FPD-KG method implementation and dataset adapters"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.24,<3",
+  "torch>=2.6,<3",
+  "transformers>=4.28.1,<5"
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8.0,<9.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"experiment_tools.darekg_fpd" = ["model_config.example.json"]

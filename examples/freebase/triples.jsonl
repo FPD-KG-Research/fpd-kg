@@ -1,0 +1,6 @@
+{"subject": "city", "relation": "resident", "object": "alice"}
+{"subject": "city", "relation": "resident", "object": "bob"}
+{"subject": "alice", "relation": "age", "object": "20"}
+{"subject": "bob", "relation": "age", "object": "30"}
+{"subject": "alice", "relation": "profession", "object": "researcher"}
+{"subject": "bob", "relation": "profession", "object": "artist"}

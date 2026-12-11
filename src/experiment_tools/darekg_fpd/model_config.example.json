@@ -1,0 +1,12 @@
+{
+  "models": [
+    {
+      "model_name": "gpt-4o",
+      "api_base": "https://api.openai.com/v1",
+      "api_key_env_var": "OPENAI_API_KEY",
+      "temperature": 0,
+      "max_tokens": 600,
+      "timeout": 60
+    }
+  ]
+}
